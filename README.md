@@ -7,14 +7,12 @@ It creates an independent transparent overlay window that can follow a target ap
 - **Transparent Overlay** — Independent transparent window using DirectComposition.
 - **Target Window Tracking** — Automatically follows the position and size of the target window.
 - **Mouse Click-Through** — Allows mouse input to pass through the overlay to underlying windows.
-
 ## Requirements
 - Windows
 - DirectX 12 compatible GPU
 - Visual Studio
 - Windows SDK
 - [Dear ImGui](https://github.com/ocornut/imgui)
-
 ## Usage
 ```cpp
 // Create an overlay attached to a target window
@@ -29,7 +27,6 @@ while (overlay.UpdateMsgAndRender())
     overlay.ImguiEnd();
 }
 ```
-
 ## Dependencies
 - [Dear ImGui](https://github.com/ocornut/imgui)
 - Direct3D 12
@@ -37,6 +34,8 @@ while (overlay.UpdateMsgAndRender())
 - DXGI
 - Win32 API
 ---
+## Screenshots
+[Overlay Screenshot](screenshoot.PNG)
 
 # OverlayDX12（中文介绍）
 **OverlayDX12** 是一个基于 **DirectX 12、DirectComposition 和 Dear ImGui** 开发的轻量级 Windows 透明 Overlay 框架。
