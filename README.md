@@ -39,7 +39,7 @@ while (overlay.UpdateMsgAndRender())
   <img src="screenshoot.PNG" width="800">
 </p>
 
-# OverlayDX12（中文介绍）
+# OverlayDX12
 **OverlayDX12** 是一个基于 **DirectX 12、DirectComposition 和 Dear ImGui** 开发的轻量级 Windows 透明 Overlay 框架。
 项目通过创建独立的透明窗口实现 UI 渲染，支持跟随指定目标窗口、鼠标穿透以及交互模式动态切换。
 
