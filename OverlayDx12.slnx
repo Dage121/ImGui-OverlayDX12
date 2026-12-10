@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OverlayDx12.vcxproj" Id="0e0fed9d-9210-4f65-b7b6-f042f8977968" />
+</Solution>
