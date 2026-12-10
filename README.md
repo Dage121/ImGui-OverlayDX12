@@ -36,7 +36,7 @@ while (overlay.UpdateMsgAndRender())
 ---
 ## Screenshots
 <p align="center">
-  <img src="Screenshots/overlay.png" width="800">
+  <img src="screenshoot.PNG" width="800">
 </p>
 
 # OverlayDX12（中文介绍）
