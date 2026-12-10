@@ -35,7 +35,9 @@ while (overlay.UpdateMsgAndRender())
 - Win32 API
 ---
 ## Screenshots
-[Overlay Screenshot](screenshoot.PNG)
+<p align="center">
+  <img src="Screenshots/overlay.png" width="800">
+</p>
 
 # OverlayDX12（中文介绍）
 **OverlayDX12** 是一个基于 **DirectX 12、DirectComposition 和 Dear ImGui** 开发的轻量级 Windows 透明 Overlay 框架。
